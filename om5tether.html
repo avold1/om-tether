@@ -765,7 +765,7 @@ async function doFocus() {
     if (r.assigned_only) { box.style.borderColor = "var(--acc)";
       msg("Kameraet ville ikke fokusere alene, men AF-punktet er satt – fokus skjer når bildet tas."); }
     else msg((r.focused === false ? "Fant ikke fokus – prøv et punkt med mer kontrast." :
-        r.focused === true ? "Fokus låst ✓" : "Fokus utført.") + (r.method ? ` (${r.method})` : ""));
+        r.focused === true ? "Fokus låst ✓" : "Fokus utført."));
   } catch (e) { msg("Feil: " + e.message); }
   $("focusbtn").disabled = false;
 }

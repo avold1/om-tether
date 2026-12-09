@@ -8,6 +8,8 @@ probably work too, but are **untested**.
 Languages: English, Norsk, Svenska, Dansk, Suomi, Deutsch, Español, Français
 (chosen automatically from the browser; change it at the top right).
 
+![OM Tether live view](screenshots/live-view.png)
+
 ## What it does
 
 - **Live view** with grid, exposure line, histogram, highlight/shadow warning,
